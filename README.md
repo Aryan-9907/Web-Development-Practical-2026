@@ -23,9 +23,9 @@
 
 ---
 
-## Practical 1: Personal Profile Webpage
-
 <div align="center">
+
+## Practical 1: Personal Profile Webpage
 
 **Aim:** To create a basic profile page using fundamental HTML.
 
@@ -46,9 +46,9 @@
 
 ---
 
-## Practical 2: Online Event Registration Page
-
 <div align="center">
+
+## Practical 2: Online Event Registration Page
 
 **Aim:** To build a validated registration form using HTML5.
 
@@ -70,9 +70,9 @@
 
 ---
 
-## Practical 3: Responsive Student Information Card
-
 <div align="center">
+
+## Practical 3: Responsive Student Information Card
 
 **Aim:** To design a responsive card using CSS.
 
@@ -96,9 +96,9 @@
 
 ---
 
-## Practical 4: Interactive Simple Calculator
-
 <div align="center">
+
+## Practical 4: Interactive Simple Calculator
 
 **Aim:** To perform arithmetic on two numbers using JavaScript.
 
@@ -120,9 +120,9 @@
 
 ---
 
-## Practical 5: Personal Portfolio Website
-
 <div align="center">
+
+## Practical 5: Personal Portfolio Website
 
 **Aim:** To design a portfolio and deploy it with GitHub Pages.
 
