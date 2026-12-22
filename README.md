@@ -1,11 +1,13 @@
 # Web Development Laboratory: Practical Submission
 
+**Made by Aryan Kumar** (ERP: RU-26-00781)
+
 **Rungta International Skills University, Bhilai** | School of Computer Science and Engineering
 
 | Detail | Value |
 |---|---|
-| Student name | Your Name |
-| Roll number | YourRollNumber |
+| Student name | Aryan Kumar |
+| ERP / Roll number | RU-26-00781 |
 | Course | Web Development: HTML, CSS and JavaScript |
 | Course code | RU-100-01-00002-V2 |
 
@@ -33,9 +35,10 @@
 | Text formatting | `<b>`, `<i>`, `<u>` |
 | Comment and structure | HTML comments, `<!DOCTYPE>`, `head`, `body` |
 
-**Output**
-
-![Unit 1: Output](Unit-1/Output_Screenshot.png)
+<p align="center">
+  <img src="Unit-1/Output_Screenshot.png" alt="Output" width="70%"><br>
+  <em>Output</em>
+</p>
 
 ---
 
@@ -52,9 +55,10 @@
 | Submit and Reset | Two form buttons |
 | Labels and validation | `<label>`, `required`, `pattern`, `minlength` |
 
-**Successful registration (sample data)**
-
-![Unit 2: Successful registration (sample data)](Unit-2/Output_Screenshot.png)
+<p align="center">
+  <img src="Unit-2/Output_Screenshot.png" alt="Successful registration (sample data)" width="70%"><br>
+  <em>Successful registration (sample data)</em>
+</p>
 
 ---
 
@@ -71,17 +75,12 @@
 | Hover effect | Card lifts with a shadow |
 | Responsive | Media query at 600px |
 
-**Desktop view**
-
-![Unit 3: Desktop view](Unit-3/Output_Screenshot.png)
-
-**Hover effect**
-
-![Unit 3: Hover effect](Unit-3/Output_Hover.png)
-
-**Mobile view**
-
-![Unit 3: Mobile view](Unit-3/Output_Mobile.png)
+<p align="center">
+  <img src="Unit-3/Output_Screenshot.png" alt="Desktop view" title="Desktop view" width="41%">
+  <img src="Unit-3/Output_Hover.png" alt="Hover effect" title="Hover effect" width="41%">
+  <img src="Unit-3/Output_Mobile.png" alt="Mobile view" title="Mobile view" width="13%"><br>
+  <em>Left to right: desktop view, hover effect, mobile view</em>
+</p>
 
 ---
 
@@ -97,13 +96,11 @@
 | Events | `addEventListener()` |
 | Show result | `textContent` (DOM) |
 
-**Multiplication**
-
-![Unit 4: Multiplication](Unit-4/Output_Screenshot.png)
-
-**Division by zero handled**
-
-![Unit 4: Division by zero handled](Unit-4/Output_Divide_By_Zero.png)
+<p align="center">
+  <img src="Unit-4/Output_Screenshot.png" alt="Multiplication" title="Multiplication" width="48%">
+  <img src="Unit-4/Output_Divide_By_Zero.png" alt="Division by zero handled" title="Division by zero handled" width="48%"><br>
+  <em>Left to right: multiplication, division by zero handled</em>
+</p>
 
 ---
 
@@ -117,29 +114,41 @@
 | Sections | About Me, Education, Skills, Contact |
 | Organised folders | `css/`, `images/` |
 | JSON data | `student.json` loaded by `script.js` |
-| GitHub and GitHub Pages | See deployment steps below |
+| GitHub and GitHub Pages | Repository files hosted with GitHub Pages |
 
-**Desktop view**
+<p align="center">
+  <img src="Unit-5/Output_Screenshot.png" alt="Desktop view" title="Desktop view" width="70%">
+  <img src="Unit-5/Output_Mobile.png" alt="Mobile view" title="Mobile view" width="25%"><br>
+  <em>Left to right: desktop view, mobile view</em>
+</p>
 
-![Unit 5: Desktop view](Unit-5/Output_Screenshot.png)
-
-**Mobile view**
-
-![Unit 5: Mobile view](Unit-5/Output_Mobile.png)
-
-**Live website:** _add your GitHub Pages link here after deployment_
-(format: `https://<username>.github.io/<repository>/Unit-5/`)
 
 ---
 
+## Repository structure
+
+```text
+├── README.md
+├── Unit-1/   index.html, screenshot
+├── Unit-2/   index.html, style.css, screenshot
+├── Unit-3/   index.html, style.css, script.js, photo.svg, screenshots
+├── Unit-4/   index.html, style.css, script.js, screenshots
+└── Unit-5/   index.html, script.js, student.json, css/, images/, screenshots
+```
+
+## Submission checklist
+
+- [x] One practical completed from each unit (five in total)
+- [x] Five unit folders created
+- [x] HTML, CSS and JavaScript files included
+- [x] Supporting files included
+- [x] Execution screenshots attached
+- [x] README.md completed
+
 ## How to run
 
-Open the `index.html` file of any unit in a web browser. For Unit 5, the data from `student.json` loads only through a web server or GitHub Pages. To test it locally, run `python -m http.server` in this folder and open `http://localhost:8000/Unit-5/`.
+Open the `index.html` file of any unit in a web browser. For Unit 5, `student.json` loads only through a web server or GitHub Pages. To test locally, run `python -m http.server` in this folder and open `http://localhost:8000/Unit-5/`.
 
-## Deployment steps (GitHub Pages)
+---
 
-1. Create a **public** GitHub repository named with your roll number.
-2. Upload the contents of this folder (`README.md` and the five `Unit-` folders) to the root of the repository.
-3. Go to **Settings > Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. After the site is published, open the Unit 5 link on a computer and a phone and check every section.
-5. Add the live link above and submit the repository link.
+<p align="center"><b>Made by Aryan Kumar</b> | ERP: RU-26-00781<br>Web Development Laboratory, Rungta International Skills University, Bhilai</p>
