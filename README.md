@@ -11,6 +11,8 @@
 | Course | Web Development: HTML, CSS and JavaScript |
 | Course code | RU-100-01-00002-V2 |
 
+**Live portfolio website:** _link to be added_
+
 ## Index
 
 | Practical | Title | Technologies | Folder |
@@ -137,8 +139,8 @@
 </div>
 
 <p align="center">
-  <img src="Unit-5/Output_Screenshot.png" alt="Desktop view" title="Desktop view" width="70%">
-  <img src="Unit-5/Output_Mobile.png" alt="Mobile view" title="Mobile view" width="25%"><br>
+  <img src="Unit-5/Output_Screenshot.png" alt="Desktop view" title="Desktop view" width="71%">
+  <img src="Unit-5/Output_Mobile.png" alt="Mobile view" title="Mobile view" width="24%"><br>
   <em>Left to right: desktop view, mobile view</em>
 </p>
 
@@ -155,6 +157,15 @@
 ├── Unit-4/   index.html, style.css, script.js, screenshots
 └── Unit-5/   index.html, script.js, student.json, css/, images/, screenshots
 ```
+
+## Submission checklist
+
+- [x] One practical completed from each unit (Practical 1 to 5)
+- [x] Five unit folders created
+- [x] HTML, CSS and JavaScript files included
+- [x] Supporting files included
+- [x] Execution screenshots attached
+- [x] README.md completed
 
 ## How to run
 
