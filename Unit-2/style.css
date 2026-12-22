@@ -1,0 +1,27 @@
+/* Practical 2 - Styles for the event registration page */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 30px 16px; background: #e8eef7; color: #1d2738;
+       font-family: "Segoe UI", Arial, sans-serif; }
+
+/* Centred white form panel */
+main { max-width: 520px; margin: auto; background: #fff; border-radius: 10px;
+       overflow: hidden; border: 1px solid #c9d4e5; }
+header { background: #173f73; color: #fff; padding: 20px 28px; }
+header h1 { margin: 0 0 6px; font-size: 1.5rem; }
+header p { margin: 0; line-height: 1.5; }
+form { padding: 12px 28px 16px; }
+
+/* Labels and form fields */
+label { display: block; margin: 12px 0 5px; font-weight: 600; }
+input, select { width: 100%; padding: 9px; border: 1px solid #9aa9c0;
+                border-radius: 5px; font: inherit; }
+.check { font-weight: normal; }
+.check input { width: auto; margin-right: 8px; }
+
+/* Submit and Reset buttons */
+.buttons { display: flex; gap: 12px; margin-top: 18px; }
+button { flex: 1; padding: 11px; border: 2px solid #173f73; border-radius: 5px;
+         font: inherit; font-weight: 600; cursor: pointer; }
+button[type="submit"] { background: #173f73; color: #fff; }
+button[type="reset"] { background: #fff; color: #173f73; }
+#message { color: #13703a; font-weight: 600; text-align: center; }

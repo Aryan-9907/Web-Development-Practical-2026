@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Placeholder photograph -->
+  <rect width="200" height="200" fill="#e6def5"/>
+  <circle cx="100" cy="80" r="42" fill="#6b539b"/>
+  <path d="M25 200c0-48 34-72 75-72s75 24 75 72z" fill="#6b539b"/>
+</svg>

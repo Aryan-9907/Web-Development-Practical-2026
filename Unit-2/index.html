@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!-- Practical 2 (Unit 2: HTML5) - Online Event Registration Page -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFest Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+    <!-- Event heading and short description -->
+    <header>
+        <h1>TechFest 2027 Registration</h1>
+        <p>A one-day college technical festival with coding contests,
+           project exhibitions and workshops. Fill in the form to take part.</p>
+    </header>
+
+    <!-- "required", "type" and "pattern" let the browser validate the input -->
+    <form id="regForm">
+        <label for="name">Participant name</label>
+        <input type="text" id="name" name="name" minlength="3" required>
+
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone number (10 digits)</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}"
+               title="Enter exactly 10 digits" required>
+
+        <label for="dob">Date of birth</label>
+        <input type="date" id="dob" name="dob" max="2010-12-31" required>
+
+        <!-- Event category selection using a dropdown list -->
+        <label for="category">Event category</label>
+        <select id="category" name="category" required>
+            <option value="">Select a category</option>
+            <option>Coding Contest</option>
+            <option>Web Design Challenge</option>
+            <option>Project Exhibition</option>
+            <option>Workshop</option>
+        </select>
+
+        <!-- Terms and conditions must be accepted -->
+        <label class="check">
+            <input type="checkbox" name="terms" required>
+            I accept the event terms and conditions
+        </label>
+
+        <div class="buttons">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+        <p id="message" role="status"></p>
+    </form>
+</main>
+
+<script>
+    // This runs only after all HTML5 validation checks have passed
+    const form = document.getElementById("regForm");
+    const message = document.getElementById("message");
+
+    form.addEventListener("submit", function (event) {
+        event.preventDefault();   // no server, so stay on the same page
+        message.textContent = "Registration successful. Thank you, " + form.elements["name"].value + "!";
+    });
+
+    // Clear the success message when the form is reset
+    form.addEventListener("reset", function () {
+        message.textContent = "";
+    });
+</script>
+</body>
+</html>

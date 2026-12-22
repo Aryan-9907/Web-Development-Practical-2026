@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- Practical 5 (Unit 5: Hosting and Deployment) - Personal Portfolio Website -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header with name and navigation links -->
+    <header>
+        <img src="images/profile.svg" alt="Profile picture">
+        <h1 id="name">Your Name</h1>
+        <p id="tagline">Computer Science student and beginner web developer</p>
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am learning web development and like turning ideas into simple,
+               responsive webpages using HTML, CSS and JavaScript.</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <table>
+                <tr><th>Qualification</th><th>Institute</th><th>Status</th></tr>
+                <tr><td>B.Tech (CSE)</td><td>Rungta International Skills University</td><td>Pursuing</td></tr>
+                <tr><td>Class 12</td><td>School name</td><td>Completed</td></tr>
+                <tr><td>Class 10</td><td>School name</td><td>Completed</td></tr>
+            </table>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <!-- script.js refills this list from student.json -->
+            <ul id="skillList">
+                <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git</li><li>GitHub Pages</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: <a id="email" href="mailto:yourname@example.com">yourname@example.com</a></p>
+            <p>GitHub: <a id="github" href="https://github.com/your-username">github.com/your-username</a></p>
+        </section>
+    </main>
+
+    <footer>Web Development Laboratory, RU-100-01-00002-V2</footer>
+    <script src="script.js"></script>
+</body>
+</html>

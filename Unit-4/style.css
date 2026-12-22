@@ -1,0 +1,19 @@
+/* Practical 4 - Calculator styles */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 40px 16px; background: #222b45; color: #222b45;
+       font-family: "Segoe UI", Arial, sans-serif; }
+main { max-width: 400px; margin: auto; padding: 26px; background: #fff; border-radius: 12px; }
+h1 { margin: 0 0 10px; text-align: center; }
+label { display: block; margin: 12px 0 5px; font-weight: 600; }
+input { width: 100%; padding: 10px; font: inherit; border: 1px solid #8c96b0; border-radius: 6px; }
+
+/* CSS Grid places the four buttons in two columns */
+.buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+button { padding: 12px; border: 0; border-radius: 6px; cursor: pointer;
+         background: #e8862e; color: #171717; font: inherit; font-weight: 600; }
+button:hover { background: #f5a14f; }
+
+/* Result box, turns red for errors */
+#result { margin: 18px 0 0; padding: 14px; text-align: center; font-size: 1.15rem;
+          background: #eef1f8; border-radius: 6px; overflow-wrap: anywhere; }
+#result.error { background: #fde5e5; color: #a11919; }
