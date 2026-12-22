@@ -13,17 +13,19 @@
 
 ## Index
 
-| Unit | Practical | Technologies | Folder |
+| Practical | Title | Technologies | Folder |
 |---|---|---|---|
-| 1 | [Personal Profile Webpage](#unit-1-personal-profile-webpage) | HTML | [Unit-1](Unit-1/) |
-| 2 | [Event Registration Page](#unit-2-online-event-registration-page) | HTML5, CSS | [Unit-2](Unit-2/) |
-| 3 | [Student Information Card](#unit-3-responsive-student-information-card) | HTML, CSS, JavaScript | [Unit-3](Unit-3/) |
-| 4 | [Simple Calculator](#unit-4-interactive-simple-calculator) | HTML, CSS, JavaScript | [Unit-4](Unit-4/) |
-| 5 | [Portfolio Website](#unit-5-personal-portfolio-website) | HTML, CSS, JavaScript, JSON | [Unit-5](Unit-5/) |
+| 1 | [Personal Profile Webpage](#practical-1-personal-profile-webpage) | HTML | [Unit-1](Unit-1/) |
+| 2 | [Event Registration Page](#practical-2-online-event-registration-page) | HTML5, CSS | [Unit-2](Unit-2/) |
+| 3 | [Student Information Card](#practical-3-responsive-student-information-card) | HTML, CSS, JavaScript | [Unit-3](Unit-3/) |
+| 4 | [Simple Calculator](#practical-4-interactive-simple-calculator) | HTML, CSS, JavaScript | [Unit-4](Unit-4/) |
+| 5 | [Portfolio Website](#practical-5-personal-portfolio-website) | HTML, CSS, JavaScript, JSON | [Unit-5](Unit-5/) |
 
 ---
 
-## Unit 1: Personal Profile Webpage
+## Practical 1: Personal Profile Webpage
+
+<div align="center">
 
 **Aim:** To create a basic profile page using fundamental HTML.
 
@@ -35,6 +37,8 @@
 | Text formatting | `<b>`, `<i>`, `<u>` |
 | Comment and structure | HTML comments, `<!DOCTYPE>`, `head`, `body` |
 
+</div>
+
 <p align="center">
   <img src="Unit-1/Output_Screenshot.png" alt="Output" width="70%"><br>
   <em>Output</em>
@@ -42,7 +46,9 @@
 
 ---
 
-## Unit 2: Online Event Registration Page
+## Practical 2: Online Event Registration Page
+
+<div align="center">
 
 **Aim:** To build a validated registration form using HTML5.
 
@@ -55,6 +61,8 @@
 | Submit and Reset | Two form buttons |
 | Labels and validation | `<label>`, `required`, `pattern`, `minlength` |
 
+</div>
+
 <p align="center">
   <img src="Unit-2/Output_Screenshot.png" alt="Successful registration (sample data)" width="70%"><br>
   <em>Successful registration (sample data)</em>
@@ -62,7 +70,9 @@
 
 ---
 
-## Unit 3: Responsive Student Information Card
+## Practical 3: Responsive Student Information Card
+
+<div align="center">
 
 **Aim:** To design a responsive card using CSS.
 
@@ -75,6 +85,8 @@
 | Hover effect | Card lifts with a shadow |
 | Responsive | Media query at 600px |
 
+</div>
+
 <p align="center">
   <img src="Unit-3/Output_Screenshot.png" alt="Desktop view" title="Desktop view" width="41%">
   <img src="Unit-3/Output_Hover.png" alt="Hover effect" title="Hover effect" width="41%">
@@ -84,7 +96,9 @@
 
 ---
 
-## Unit 4: Interactive Simple Calculator
+## Practical 4: Interactive Simple Calculator
+
+<div align="center">
 
 **Aim:** To perform arithmetic on two numbers using JavaScript.
 
@@ -96,6 +110,8 @@
 | Events | `addEventListener()` |
 | Show result | `textContent` (DOM) |
 
+</div>
+
 <p align="center">
   <img src="Unit-4/Output_Screenshot.png" alt="Multiplication" title="Multiplication" width="48%">
   <img src="Unit-4/Output_Divide_By_Zero.png" alt="Division by zero handled" title="Division by zero handled" width="48%"><br>
@@ -104,7 +120,9 @@
 
 ---
 
-## Unit 5: Personal Portfolio Website
+## Practical 5: Personal Portfolio Website
+
+<div align="center">
 
 **Aim:** To design a portfolio and deploy it with GitHub Pages.
 
@@ -115,6 +133,8 @@
 | Organised folders | `css/`, `images/` |
 | JSON data | `student.json` loaded by `script.js` |
 | GitHub and GitHub Pages | Repository files hosted with GitHub Pages |
+
+</div>
 
 <p align="center">
   <img src="Unit-5/Output_Screenshot.png" alt="Desktop view" title="Desktop view" width="70%">
@@ -138,7 +158,7 @@
 
 ## Submission checklist
 
-- [x] One practical completed from each unit (five in total)
+- [x] One practical completed from each unit (Practical 1 to 5)
 - [x] Five unit folders created
 - [x] HTML, CSS and JavaScript files included
 - [x] Supporting files included
