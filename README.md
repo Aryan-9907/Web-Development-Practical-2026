@@ -158,15 +158,6 @@
 └── Unit-5/   index.html, script.js, student.json, css/, images/, screenshots
 ```
 
-## Submission checklist
-
-- [x] One practical completed from each unit (Practical 1 to 5)
-- [x] Five unit folders created
-- [x] HTML, CSS and JavaScript files included
-- [x] Supporting files included
-- [x] Execution screenshots attached
-- [x] README.md completed
-
 ## How to run
 
 Open the `index.html` file of any unit in a web browser. For Unit 5, `student.json` loads only through a web server or GitHub Pages. To test locally, run `python -m http.server` in this folder and open `http://localhost:8000/Unit-5/`.
