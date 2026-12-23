@@ -11,7 +11,7 @@
 | Course | Web Development: HTML, CSS and JavaScript |
 | Course code | RU-100-01-00002-V2 |
 
-**Live portfolio website:** _link to be added_
+**Live portfolio website:** https://aryan-9907.github.io/Web-Development-Practical-2026/Unit-5/
 
 ## Index
 
