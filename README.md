@@ -11,8 +11,6 @@
 | Course | Web Development: HTML, CSS and JavaScript |
 | Course code | RU-100-01-00002-V2 |
 
-**Live portfolio website:** https://aryan-9907.github.io/Web-Development-Practical-2026/Unit-5/
-
 ## Index
 
 | Practical | Title | Technologies | Folder |
@@ -144,6 +142,7 @@
   <em>Left to right: desktop view, mobile view</em>
 </p>
 
+**Live portfolio website:** https://aryan-9907.github.io/Web-Development-Practical-2026/Unit-5/
 
 ---
 
